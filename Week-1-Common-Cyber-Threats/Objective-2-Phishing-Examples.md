@@ -1,98 +1,102 @@
-# Objective 2: Phishing Email and SMS Examples
+# Objective 2: Three Phishing Email and SMS Examples
 
 ## 1. Introduction
 
-Phishing is a cyberattack in which attackers pretend to be trusted organizations or people to trick users into sharing personal information, passwords, banking details, or OTPs.
+Phishing is a cyberattack in which criminals pretend to be trusted organizations or people to trick users into sharing personal information, banking details, passwords or OTPs.
 
-In this objective, I studied three common examples of phishing messages and identified their warning signs.
+For this activity, I studied three phishing and smishing examples published in official cybersecurity awareness sources. I identified the warning signs and learned how users can stay safe.
 
-## 2. Example 1: Fake Bank KYC Update SMS
+## 2. Example 1: Fake Electricity Bill SMS
 
-**Sample Message (Educational Example):**
+**Source:** Indian Cyber Crime Coordination Centre (I4C) advisory, 10 May 2022.
 
-"Dear Customer, your bank account requires a KYC update. Please verify your details through the link provided in this message to avoid account restrictions."
+**Example from the source:**
 
-**Warning Signs:**
-- The message creates fear by mentioning account restrictions.
-- It asks the customer to verify personal information.
-- It contains an unexpected link.
-- The sender may not be an official bank communication channel.
-
-**How to Stay Safe:**
-- Do not click unexpected links.
-- Never share OTPs, PINs, or passwords.
-- Contact the bank using its official website or phone number.
-
-**Reference:**  
-https://www.csir.res.in/sites/default/files/2023-03/Cyber-security-tips-by-cyber-dost_0.pdf
-
-## 3. Example 2: Fake Electricity Bill SMS
-
-**Sample Message (Educational Example):**
-
-"Your electricity bill is pending. Your service may be affected if you do not verify your payment immediately. Please check the message carefully before taking any action."
+Fraudsters send SMS messages claiming that the electricity supply will be disconnected that night because the previous bill has not been updated. The message asks the customer to contact an unknown number immediately.
 
 **Warning Signs:**
-- It creates urgency and fear.
-- It may come from an unknown or suspicious sender.
-- It may ask the user to click a payment link.
-- It may request personal or financial information.
+- Urgent threat of electricity disconnection.
+- Request to contact an unfamiliar phone number.
+- The sender pretends to represent an electricity department.
+- The fraudster may ask for banking details or remote-access app installation.
 
-**How to Stay Safe:**
-- Verify bills through the electricity provider's official website.
-- Do not share banking information through unknown links.
-- Report suspicious messages.
+**Safety Measures:**
+- Verify bills through the electricity provider's official website or app.
+- Do not call unknown numbers provided in suspicious messages.
+- Never share banking details or OTPs.
+- Do not install applications at the request of unknown callers.
 
-**Reference:**  
+**Source Link:**  
 https://cybercrime.gov.in/Webform/theme/resources/advisories/FakeSMSsrelatedtounpaidElectricityBilltodupecitizens.pdf
 
-## 4. Example 3: Fake Prize or Reward Email
+## 3. Example 2: Fake Government Email Verification
 
-**Sample Message (Educational Example):**
+**Source:** CERT-In advisory – Phishing Campaign Targeting Users of email.gov.in, 1 September 2020.
 
-"Congratulations! You have been selected for a special reward. Follow the instructions in this message to claim your prize."
+**Example from the source:**
+
+CERT-In reported emails pretending to come from the National Informatics Centre (NIC). These emails asked users to verify their official email accounts through links leading to fake websites.
 
 **Warning Signs:**
-- It offers an unexpected prize.
-- It may create excitement to make the user act quickly.
-- It may contain suspicious links or attachments.
-- It may request personal or financial information.
+- Unexpected email account verification request.
+- Sender pretends to represent a trusted government organization.
+- Website address looks similar to the genuine website but is not authentic.
+- The page asks users to enter their login credentials.
 
-**How to Stay Safe:**
-- Do not trust unexpected prize messages.
-- Verify offers through the official organization.
-- Never provide passwords, OTPs, or banking details.
+**Safety Measures:**
+- Check the complete sender email address.
+- Verify website addresses carefully.
+- Open official websites directly through the browser.
+- Never enter passwords on suspicious websites.
 
-**Reference:**  
-https://support.google.com/mail/answer/8253
+**Source Link:**  
+https://www.cert-in.org.in/s2cMainServlet?CACODE=CICA-2020-2788&pageid=PUBADV01
+
+## 4. Example 3: Fake KYC Update SMS or Call
+
+**Source:** Cyber Dost – Cyber Security Awareness Booklet, Ministry of Home Affairs / I4C.
+
+**Example from the source:**
+
+Cyber Dost warns about fraudulent SMS messages and calls claiming that a bank or digital wallet account will be blocked unless KYC verification is completed. Fraudsters may ask users to share personal information or install remote-access applications.
+
+**Warning Signs:**
+- Unexpected KYC update message or call.
+- Threat that an account will be blocked.
+- Request for personal or banking information.
+- Instructions to install remote-access applications.
+
+**Safety Measures:**
+- Contact the bank through its official customer-care channel.
+- Do not share OTPs, PINs or passwords.
+- Never install remote-access applications for KYC verification.
+- Complete KYC only through authorized channels.
+
+**Source Link:**  
+https://www.csir.res.in/sites/default/files/2023-03/Cyber-security-tips-by-cyber-dost_0.pdf
 
 ## 5. Common Phishing Warning Signs
 
-1. Unknown or suspicious sender addresses.
+1. Unknown or suspicious sender details.
 2. Urgent or threatening language.
-3. Unexpected links and attachments.
-4. Requests for passwords, PINs, or OTPs.
-5. Offers that seem too good to be true.
-6. Suspicious website addresses.
+3. Unexpected links or attachments.
+4. Requests for passwords, PINs or OTPs.
+5. Fake websites imitating trusted organizations.
+6. Requests to install unknown applications.
 
-## 6. General Safety Measures
+## 6. Conclusion
 
-- Stop and think before clicking links.
-- Verify the sender through an official communication channel.
-- Never share passwords or OTPs.
-- Use strong and unique passwords.
-- Report suspicious emails and SMS messages.
-- Visit official websites directly instead of using unknown links.
+By studying these three official cybersecurity awareness examples, I learned how phishing and smishing attacks use fake electricity bill messages, government email verification requests and KYC update messages to deceive people.
 
-## 7. Conclusion
+I understood the importance of checking the sender, verifying website addresses and avoiding suspicious links. I also learned never to share sensitive information or install unknown applications based on unexpected messages or calls.
 
-Through this activity, I learned how phishing messages can appear in the form of bank alerts, electricity bill notifications, and prize offers. I also learned to identify warning signs such as urgency, suspicious links, unknown senders, and requests for sensitive information.
+## 7. References
 
-This activity improved my awareness of phishing attacks and taught me the importance of verifying messages before responding.
+1. Indian Cyber Crime Coordination Centre (I4C) – Fake SMS related to unpaid electricity bills:  
+https://cybercrime.gov.in/Webform/theme/resources/advisories/FakeSMSsrelatedtounpaidElectricityBilltodupecitizens.pdf
 
-## 8. References
+2. CERT-In – Phishing Campaign Targeting Users of email.gov.in:  
+https://www.cert-in.org.in/s2cMainServlet?CACODE=CICA-2020-2788&pageid=PUBADV01
 
-1. CERT-In: https://www.cert-in.org.in/
-2. Indian Cyber Crime Coordination Centre: https://cybercrime.gov.in/
-3. Google Gmail Safety: https://support.google.com/mail/answer/8253
-4. Cyber Dost awareness material: https://www.csir.res.in/sites/default/files/2023-03/Cyber-security-tips-by-cyber-dost_0.pdf
+3. Cyber Dost – Cyber Security Awareness Booklet:  
+https://www.csir.res.in/sites/default/files/2023-03/Cyber-security-tips-by-cyber-dost_0.pdf
