@@ -52,28 +52,26 @@ CERT-In reported emails pretending to come from the National Informatics Centre 
 **Source Link:**  
 https://www.cert-in.org.in/s2cMainServlet?CACODE=CICA-2020-2788&pageid=PUBADV01
 
-## 4. Example 3: Fake KYC Update SMS or Call
+## 4.Example 3: Fake Bank KYC Update SMS
 
-**Source:** Cyber Dost – Cyber Security Awareness Booklet, Ministry of Home Affairs / I4C.
+**Source:** CERT-In – Phishing Websites Hosted on NGROK Platform, Targeting Indian Banking Customers (10 August 2021).
 
-**Example from the source:**
-
-Cyber Dost warns about fraudulent SMS messages and calls claiming that a bank or digital wallet account will be blocked unless KYC verification is completed. Fraudsters may ask users to share personal information or install remote-access applications.
+**Example from the source:** CERT-In reported fraudulent SMS messages claiming that a bank account would be suspended unless the customer completed KYC verification. The message included a suspicious link leading to a fake banking website designed to collect internet banking credentials and OTPs.
 
 **Warning Signs:**
-- Unexpected KYC update message or call.
-- Threat that an account will be blocked.
-- Request for personal or banking information.
-- Instructions to install remote-access applications.
+- Unexpected KYC verification message.
+- Threat of bank account suspension.
+- Suspicious or unfamiliar website link.
+- Request for banking credentials and OTP.
 
 **Safety Measures:**
-- Contact the bank through its official customer-care channel.
-- Do not share OTPs, PINs or passwords.
-- Never install remote-access applications for KYC verification.
-- Complete KYC only through authorized channels.
+- Do not click links in unexpected bank messages.
+- Contact the bank through its official website or customer-care number.
+- Never share passwords, PINs or OTPs.
+- Use only the bank's official app or website.
 
 **Source Link:**  
-https://www.csir.res.in/sites/default/files/2023-03/Cyber-security-tips-by-cyber-dost_0.pdf
+https://www.cert-in.org.in/s2cMainServlet?CACODE=CICA-2021-2948&pageid=PUBADV01
 
 ## 5. Common Phishing Warning Signs
 
